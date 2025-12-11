@@ -347,7 +347,7 @@ SELECT CODPRO, DESPRO, MARPRO, PREVEN, CODCAT FROM PRODUCTO WHERE (CODPRO = @COD
                   </DbCommand>
                 </InsertCommand>
                 <SelectCommand>
-                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
                     <CommandText>SELECT CODPRO, DESPRO, MARPRO, PREVEN, CODCAT FROM dbo.PRODUCTO</CommandText>
                     <Parameters />
                   </DbCommand>
